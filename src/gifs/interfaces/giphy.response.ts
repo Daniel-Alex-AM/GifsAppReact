@@ -100,17 +100,16 @@ export interface Looping {
     mp4:      string;
 }
 
-export enum Rating {
+/*export enum Rating {
     G = "g",
-}
+}*/
+export type Rating = 'G' | 'PG';
 
-export enum TrendingDatetime {
-    The00000000000000 = "0000-00-00 00:00:00",
-}
+export type TrendingDatetime =
+    'The00000000000000' | '0000-00-00 00:00:00';
 
-export enum Type {
-    GIF = "gif",
-}
+export type Type =
+    'GIF' | "gif";
 
 export interface User {
     avatar_url:    string;
